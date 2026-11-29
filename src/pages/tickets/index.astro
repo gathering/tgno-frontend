@@ -184,6 +184,7 @@ const activeIndex = importantDates
               timespan="til hele arrangementet"
               price={1690}
               class="min-w-full"
+              unavailable
             >
               <p>
                 Gir deg tilgang til hele eventet fra start til slutt. Dette er
@@ -196,6 +197,7 @@ const activeIndex = importantDates
               name="LANpass, 2 dagers"
               timespan="Onsdag til Fredag eller Fredag til Søndag"
               price={1049}
+              unavailable
             >
               <p>
                 Dette er en deltakerbillett for deg som ikke har tid eller
@@ -217,6 +219,7 @@ const activeIndex = importantDates
                 child: 399,
               }}
               seatless
+              unavailable
             >
               <li slot="additional-features">
                 Kan ikke delta i de offisielle konkurranser som er under{" "}
@@ -238,6 +241,7 @@ const activeIndex = importantDates
                 child: 99,
               }}
               seatless
+              unavailable
             >
               <li slot="additional-features">
                 Kan ikke delta i de offisielle konkurranser som er under{" "}
@@ -256,6 +260,7 @@ const activeIndex = importantDates
               timespan="til hele arrangementet"
               price={349}
               seatless
+              unavailable
             >
               <div
                 slot="price-extra"
@@ -288,6 +293,7 @@ const activeIndex = importantDates
               price={99}
               seatless
               kanduless
+              unavailable
             >
               <li slot="additional-features">
                 Er kun tilgjengelig for personer med gyldig ledsagerbevis
@@ -319,7 +325,12 @@ const activeIndex = importantDates
                 <li>Badge og lanyard med årets design</li>
               </ul>
             </TicketBox>
-            <TicketBox name="Frokostpakke" price={299} variant="product">
+            <TicketBox
+              name="Frokostpakke"
+              price={299}
+              variant="product"
+              unavailable
+            >
               <p
                 slot="features"
                 class="text-xs bg-purple-800/5 border-1 border-purple-200 rounded-md p-4"
@@ -345,7 +356,12 @@ const activeIndex = importantDates
                 frukt.
               </p>
             </TicketBox>
-            <TicketBox name="Premiumparkering" price={690} variant="product">
+            <TicketBox
+              name="Premiumparkering"
+              price={690}
+              variant="product"
+              unavailable
+            >
               <span slot="features"></span>
               <p>
                 Parker bilen på parkeringsplassen rett ved hovedinngangen.
@@ -362,6 +378,7 @@ const activeIndex = importantDates
               price={15000}
               variant="product"
               class="min-w-full border-8 border-sky-800"
+              unavailable
             >
               <span slot="features"></span>
               <p>
