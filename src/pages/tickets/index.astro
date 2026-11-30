@@ -21,23 +21,23 @@ const boxStyles = [
 const importantDates = [
   {
     activeFrom: "2026-12-01T13:37:00+01:00",
-    text: "1. Desember, 13:37 – Billettsalget åpner",
+    text: "1. desember, 13:37 – Billettsalget åpner",
   },
   {
-    activeFrom: "2027-02-24T00:00:00+02:00",
-    text: "Rundt 24. Februar – Setereservasjon åpner",
+    activeFrom: "2027-02-24T00:00:00+01:00",
+    text: "Rundt 24. februar – Setereservasjon åpner",
   },
   {
-    activeFrom: "2027-03-10T00:00:00+02:00",
-    text: "Rundt 10. Mars – Forhåndsinnsjekk åpner",
+    activeFrom: "2027-03-10T00:00:00+01:00",
+    text: "Rundt 10. mars – Forhåndsinnsjekk åpner",
   },
   {
-    activeFrom: "2027-03-22T12:00:00+02:00",
-    text: "Rundt 22. Mars, 12:00 – Setereservasjon stenger",
+    activeFrom: "2027-03-22T12:00:00+01:00",
+    text: "Rundt 22. mars, 12:00 – Setereservasjon stenger",
   },
   {
-    activeFrom: "2027-03-24T00:00:00+02:00",
-    text: "24. Mars – Dørene åpner",
+    activeFrom: "2027-03-24T00:00:00+01:00",
+    text: "24. mars – Dørene åpner",
   },
 ];
 
@@ -204,7 +204,7 @@ const activeIndex = importantDates
             </TicketBox>
             <TicketBox
               name="LANpass, 2 dagers"
-              timespan="Onsdag til Fredag eller Fredag til Søndag"
+              timespan="onsdag til fredag eller fredag til søndag"
               price={1099}
             >
               <p>
@@ -230,9 +230,8 @@ const activeIndex = importantDates
               seatless
             >
               <li slot="additional-features">
-                Kan ikke delta i de offisielle konkurranser som er under{" "}
-                <a href="/competitions/creative">Kreative</a>
-                og <a href="/competitions/esport">E-sport</a> på TG.no
+                Kan ikke delta i de offisielle konkurransene som arrangeres av
+                The Gathering.
               </li>
               <p>
                 Besøksbilett til arrangementet hele uken uten sitteplass. Du kan
@@ -251,9 +250,8 @@ const activeIndex = importantDates
               seatless
             >
               <li slot="additional-features">
-                Kan ikke delta i de offisielle konkurranser som er under{" "}
-                <a href="/competitions/creative">Kreative</a>
-                og <a href="/competitions/esport">E-sport</a> på TG.no
+                Kan ikke delta i de offisielle konkurransene som arrangeres av
+                The Gathering.
               </li>
               <p>
                 1-dags besøksbilett til arrangementet uten sitteplass. Inngang
@@ -270,7 +268,7 @@ const activeIndex = importantDates
               kanduless
             >
               <li slot="additional-features">
-                Er kun tilgjengelig for personer med gyldig ledsagerbevis
+                Er kun tilgjengelig for personer med gyldig ledsagerbevis.
               </li>
             </TicketBox>
           </div>
@@ -303,7 +301,8 @@ const activeIndex = importantDates
               <p>
                 Parker bilen på parkeringsplassen rett ved hovedinngangen.
                 Perfekt for deg som ønsker rask og enkel tilgang til bilen din.
-                <br />
+              </p>
+              <p>
                 <em>
                   Merk: Du må sjekke inn og få utlevert dine billetter før du
                   får tilgang til parkeringsplassen din.
