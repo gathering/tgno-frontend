@@ -44,11 +44,11 @@ const STYLES = {
   pending:
     "bg-black text-white prose-headings:text-white prose-strong:text-white",
   standard:
-    "bg-white shadow-lg text-black prose-headings:text-black prose-strong:text-black",
+    "bg-white shadow-lg text-black prose-headings:text-black prose-strong:text-black border-8 border-sky-800",
   seatless:
-    "bg-sky-200 shadow-lg text-black prose-headings:text-black prose-strong:text-black",
+    "bg-white/70 shadow-lg text-black prose-headings:text-black prose-strong:text-black border-2 border-sky-800",
   product:
-    "bg-white shadow-lg text-black prose-headings:text-black prose-strong:text-black",
+    "bg-white shadow-lg text-black prose-headings:text-black prose-strong:text-black prose-li:marker:text-black",
 };
 
 const style =
@@ -82,14 +82,14 @@ const boxStyles = `p-6 rounded-3xl sm:mx-auto sm:rounded-2xl ${style} prose rela
     </div>
   ) : null}
   <slot name="features">
-    <ul class="text-xs list-none bg-black/15 rounded-md p-4 prose-a:text-inherit">
+    <ul class="text-xs list-none bg-purple-800/5 border-1 border-purple-200 rounded-md p-4 prose-a:text-inherit">
       <li>
         {seatless
-          ? "Ingen sitteplass inkludert"
-          : "Inkludert sitteplass på på 120 cm"}
+          ? "Ingen sitteplass inkludert."
+          : "Inkludert sitteplass på 120 cm."}
       </li>
-      <li>{timespan ? `Gir tilgang ${timespan}` : null}</li>
-      {kanduless ? null : <li>Inkludert medlemskap i KANDU</li>}
+      <li>{timespan ? `Gir tilgang ${timespan}.` : null}</li>
+      {kanduless ? null : <li>Inkludert medlemskap i KANDU.</li>}
       <slot name="additional-features" />
     </ul>
   </slot>
