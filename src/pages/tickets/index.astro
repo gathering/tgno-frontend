@@ -24,14 +24,16 @@ const importantDates = [
     text: "1. Desember, 13:37 – Billettsalget åpner",
   },
   {
-    activeFrom: "2027-03-24T00:00:00+02:00",
-    text: "TBA – Setereservasjon åpner",
+    activeFrom: "2027-02-24T00:00:00+02:00",
+    text: "Rundt 24. Februar – Setereservasjon åpner",
   },
   {
-    text: "TBA – Forhåndsinnsjekk åpner",
+    activeFrom: "2027-03-10T00:00:00+02:00",
+    text: "Rundt 10. Mars – Forhåndsinnsjekk åpner",
   },
   {
-    text: "TBA – Setereservasjon stenger",
+    activeFrom: "2027-03-22T12:00:00+02:00",
+    text: "Rundt 22. Mars, 12:00 – Setereservasjon stenger",
   },
   {
     activeFrom: "2027-03-24T00:00:00+02:00",
@@ -158,7 +160,7 @@ const activeIndex = importantDates
             Hold øye med de følgende datoene for å sikre deg billetter og de
             setene du ønsker på The Gathering 2027:
           </p>
-          <ul>
+          <ul class="not-prose">
             {importantDates.map((item, index) => (
               <li class={index === activeIndex ? "font-bold" : ""}>
                 {item.text}
@@ -183,9 +185,8 @@ const activeIndex = importantDates
             <TicketBox
               name="LANpass"
               timespan="til hele arrangementet"
-              price={1690}
+              price={1790}
               class="min-w-full"
-              unavailable
             >
               <p>
                 Gir deg tilgang til hele eventet fra start til slutt. Dette er
@@ -197,8 +198,7 @@ const activeIndex = importantDates
             <TicketBox
               name="LANpass, 2 dagers"
               timespan="Onsdag til Fredag eller Fredag til Søndag"
-              price={1049}
-              unavailable
+              price={1099}
             >
               <p>
                 Dette er en deltakerbillett for deg som ikke har tid eller
@@ -220,7 +220,6 @@ const activeIndex = importantDates
                 child: 399,
               }}
               seatless
-              unavailable
             >
               <li slot="additional-features">
                 Kan ikke delta i de offisielle konkurranser som er under{" "}
@@ -242,7 +241,6 @@ const activeIndex = importantDates
                 child: 99,
               }}
               seatless
-              unavailable
             >
               <li slot="additional-features">
                 Kan ikke delta i de offisielle konkurranser som er under{" "}
@@ -257,44 +255,11 @@ const activeIndex = importantDates
               <p>Kan kun delta i mindre konkurranser og turneringer.</p>
             </TicketBox>
             <TicketBox
-              name="UngINN EXPOpass - Ukespass"
-              timespan="til hele arrangementet"
-              price={349}
-              seatless
-              unavailable
-            >
-              <div
-                slot="price-extra"
-                class="flex justify-between items-center w-full not-prose"
-              >
-                <div class="flex flex-col"></div>
-                <img
-                  src="/sponsors/unginn.svg"
-                  alt="UngINN logo"
-                  class="h-12 object-contain"
-                />
-              </div>
-
-              <li slot="additional-features">
-                Kan ikke delta i de offisielle konkurranser som er under
-                <a href="/competitions/creative">Kreative</a> og
-                <a href="/competitions/esport">E-sport</a> på TG.no
-              </li>
-
-              <p>
-                Denne billetter gjelder for alle ungdommer i Innlandet med
-                UngINN-kortet. UngINN-kortet må fremvises enten fysisk eller
-                digitalt sammen med legitimasjon ved ankomst til arrangementet.
-              </p>
-              <p>Kan kun delta i mindre konkurranser og turneringer.</p>
-            </TicketBox>
-            <TicketBox
               name="Ledsagerbillett"
               timespan="på lik linje som deltakeren du følger"
               price={99}
               seatless
               kanduless
-              unavailable
             >
               <li slot="additional-features">
                 Er kun tilgjengelig for personer med gyldig ledsagerbevis
@@ -357,12 +322,7 @@ const activeIndex = importantDates
                 frukt.
               </p>
             </TicketBox>
-            <TicketBox
-              name="Premiumparkering"
-              price={690}
-              variant="product"
-              unavailable
-            >
+            <TicketBox name="Premiumparkering" price={699} variant="product">
               <span slot="features"></span>
               <p>
                 Parker bilen på parkeringsplassen rett ved hovedinngangen.
