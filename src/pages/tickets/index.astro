@@ -92,11 +92,18 @@ const activeIndex = importantDates
           <section class="prose prose-strong:text-white">
             <H2 text="Opplev Norges største dataparty!" />
             <p>
-              The Gathering (TG) er et av de største arrangementene for gaming,
-              kreativitet og teknologi i Norge. Uansett om du er gamer,
-              utvikler, kreativ skaper eller bare nysgjerrig på den digitale
-              verdenen, er TG stedet for deg. Samle deg med 2000 deltakere for
-              en uke full av spennende aktiviteter, konkurranser og moro.
+              The Gathering (TG) er et av Norges største arrangementer for
+              gaming, kreativitet og teknologi. Enten du er gamer, utvikler,
+              kreativ skaper eller bare nysgjerrig, er TG stedet for deg. Temaet
+              for TG27 er{" "}
+              <a
+                href="https://www.youtube.com/watch?v=u2YAkS0IchI"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Bifrost
+              </a>
+              .
             </p>
             <p>
               <strong>
@@ -209,7 +216,8 @@ const activeIndex = importantDates
               <p>
                 Du kan delta i alle konkurranser med denne billetten, men merk
                 at enkelte konkurranser kan kreve at du er tilstede på The
-                Gathering til gitte tidspunkter.
+                Gathering til gitte tidspunkter ut over dagene du har kjøpt
+                billett for.
               </p>
             </TicketBox>
             <TicketBox
@@ -234,7 +242,7 @@ const activeIndex = importantDates
               <p>Kan kun delta i mindre konkurranser og turneringer.</p>
             </TicketBox>
             <TicketBox
-              name="EXPOpass - Dagsbilett"
+              name="EXPOpass - Dagspass"
               timespan="til den dagen billetten benyttes"
               price={{
                 adult: 299,
@@ -266,16 +274,15 @@ const activeIndex = importantDates
               </li>
             </TicketBox>
           </div>
+          <p class="mt-6 text-sm text-black">
+            <strong>Merk:</strong> Kjøpte billetter kan ikke avbestilles etter
+            kjøp.
+          </p>
         </section>
         <section class={` min-w-full sm:col-span-7 sm:col-start-1 sm:h-min`}>
           <H3>Tilleggsprodukter</H3>
           <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-6">
-            <TicketBox
-              name="Collectors Bundle"
-              price={1090}
-              variant="product"
-              unavailable
-            >
+            <TicketBox name="Collectors Bundle" price={1090} variant="product">
               <span slot="features"></span>
               <p>
                 La TG27-minnene leve videre etter påsken! Denne pakken gir deg
@@ -284,19 +291,14 @@ const activeIndex = importantDates
               </p>
               <p>Pakken inneholder:</p>
               <ul>
-                <li>Genser med TG-logo</li>
-                <li>Musematte med årets design</li>
-                <li>T-skjorte med årets design</li>
-                <li>TG-brandet håndkle</li>
-                <li>Badge og lanyard med årets design</li>
+                <li>Hoodie</li>
+                <li>T-skjorte</li>
+                <li>Musematte</li>
+                <li>Badge/lanyard</li>
+                <li>Kopp</li>
               </ul>
             </TicketBox>
-            <TicketBox
-              name="Frokostpakke"
-              price={299}
-              variant="product"
-              unavailable
-            >
+            <TicketBox name="Frokostpakke" variant="product">
               <p
                 slot="features"
                 class="text-xs bg-purple-800/5 border-1 border-purple-200 rounded-md p-4"
@@ -304,22 +306,8 @@ const activeIndex = importantDates
                 Glutenfrie alternativer finnes.
               </p>
               <p>
-                Få tilgang til et utvalg av ferske, nysmurte baguetter og
-                ciabatta under TG. Frokostpakken hentes i TG-Shoppen mellom
-                09:30-11:30 (torsdag, fredag og lørdag).
-              </p>
-              <p>Velg mellom</p>
-
-              <ul>
-                <li>
-                  Nysmurte baguetter med ost og skinke eller brie og salami.
-                </li>
-                <li>En digg ciabatta med kyllingsalat.</li>
-              </ul>
-
-              <p>
-                Du får også én 0,5l utvalgt drikke til alle måltider, samt én
-                frukt.
+                Informasjon kommer. Pakken vil kunne bestilles senere og legges
+                til din eksisterende ordre.
               </p>
             </TicketBox>
             <TicketBox name="Premiumparkering" price={699} variant="product">
@@ -333,40 +321,6 @@ const activeIndex = importantDates
                   får tilgang til parkeringsplassen din.
                 </em>
               </p>
-            </TicketBox>
-            <TicketBox
-              name="Premium Supporter Bundle"
-              price={15000}
-              variant="product"
-              class="min-w-full border-8 border-sky-800"
-              unavailable
-            >
-              <span slot="features"></span>
-              <p>
-                For deg som vil ha den ultimate TG-opplevelsen, men også ønsker
-                å støtte The Gathering.
-              </p>
-              <p>Du får</p>
-
-              <ul>
-                <li>
-                  Overnatting for én person (eget hotellrom på{" "}
-                  <a
-                    href="https://www.scandichotels.com/no/hotell/scandic-hamar"
-                    target="_blank"
-                  >
-                    Scandic Hamar
-                  </a>
-                  )
-                </li>
-                <li>Eksklusiv merch-pakke</li>
-                <li>Express-innsjekk</li>
-                <li>Frokostpakke hver morgen i skipet, levert til din plass</li>
-                <li>Privat parkeringsplass ved inngangen</li>
-                <li>Mat- og drikkebonger</li>
-                <li>Kveldssnacks fra shoppen</li>
-                <li>Andre overraskelser</li>
-              </ul>
             </TicketBox>
           </div>
         </section>
