@@ -1,0 +1,57 @@
+---
+interface Props {
+  class?: string;
+}
+
+const { class: classNames } = Astro.props;
+---
+
+<!-- Bifrost: a rainbow gradient border around a dark panel -->
+<section
+  class={`relative rounded-3xl p-[2px] bg-gradient-to-r from-orange-500 via-fuchsia-500 to-sky-500 shadow-[0_0_40px_-8px] shadow-fuchsia-500/40 ${classNames}`}
+>
+  <div class="relative overflow-hidden rounded-[22px] bg-gradient-to-br from-[#150a2e] via-[#0b0b1c] to-[#06182b] p-6 sm:p-10 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
+    <div
+      class="pointer-events-none absolute -top-24 -right-24 h-72 w-72 rounded-full bg-fuchsia-500/20 blur-3xl"
+      aria-hidden="true"
+    ></div>
+    <div
+      class="pointer-events-none absolute -bottom-24 -left-16 h-64 w-64 rounded-full bg-sky-500/20 blur-3xl"
+      aria-hidden="true"
+    ></div>
+
+    <div class="relative">
+      <p class="inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1 text-xs sm:text-sm font-semibold uppercase tracking-widest text-white">
+        <span class="relative flex h-2.5 w-2.5">
+          <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-green-400 opacity-75"></span>
+          <span class="relative inline-flex h-2.5 w-2.5 rounded-full bg-green-400"></span>
+        </span>
+        Billettsalget er åpent
+      </p>
+      <h2 class="mt-3 text-4xl sm:text-6xl font-extrabold text-white">
+        Sikre deg billett til{" "}
+        <span class="bg-gradient-to-r from-orange-400 via-fuchsia-400 to-sky-400 bg-clip-text text-transparent">
+          TG27
+        </span>
+      </h2>
+      <p class="mt-2 text-lg sm:text-xl text-white/80">
+        24.–28. mars i Vikingskipet, Hamar. Se deg i påsken!
+      </p>
+    </div>
+
+    <aside class="relative flex flex-col sm:flex-row lg:flex-col gap-3">
+      <a
+        href="https://www.geekevents.org/tg27/#/shop"
+        class="block rounded-full bg-orange-500 px-8 py-4 text-center text-lg font-bold text-white shadow-lg shadow-orange-500/30 transition hover:scale-105 hover:bg-orange-400 focus:outline-none focus-visible:ring-4 focus-visible:ring-white/60"
+      >
+        Kjøp billett →
+      </a>
+      <a
+        href="/tickets"
+        class="block rounded-full border border-white/40 px-8 py-3 text-center text-white transition hover:bg-white/10 focus:outline-none focus-visible:ring-4 focus-visible:ring-white/60"
+      >
+        Priser og billettinfo
+      </a>
+    </aside>
+  </div>
+</section>
