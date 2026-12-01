@@ -7,7 +7,7 @@ import Button from "../components/Button.astro";
 import IntroSection from "../components/frontpage/IntroSection.astro";
 import { fetchArticles } from "../utils";
 import { API_URL } from "../utils/runtime-env";
-import TicketBanner from "../components/frontpage/TicketBanner.astro";
+import TicketsHero from "../components/frontpage/TicketsHero.astro";
 import FrivilligHero from "../components/frontpage/FrivilligHero.astro";
 
 const TG_THEMES = {
@@ -74,7 +74,7 @@ const articles =
             I NORGES FETESTE PÅSKEHYTTE!
           </h2>
         </div>
-        <TicketBanner class="mb-4" />
+        <TicketsHero class="sm:min-h-[300px] mb-4" />
         <FrivilligHero class="sm:min-h-[300px] mb-4" />
         <div class="sm:hidden mb-4">
           <NewsComp articles={articles.slice(0, 3)} />
