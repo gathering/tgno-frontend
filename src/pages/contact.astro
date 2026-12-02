@@ -20,7 +20,8 @@ const boxStyles = [
 <script
   is:inline
   id="zammad_form_script"
-  src="https://support.gathering.org/assets/form/form.js"></script>
+  src="https://support.gathering.org/assets/form/form.js"
+></script>
 
 <script>
   // @ts-ignore
@@ -69,14 +70,14 @@ const boxStyles = [
         <div class:list={[...boxStyles, "border-white", "border"]}>
           <H2 text="Generell informasjon" />
           <p>
-            Våre kontaktpersoner foretrekker å få henvendelser og spørsmål via
-            skjemaet på denne siden (går via epost). Dette fordi alle som jobber
-            med The Gathering gjør dette frivillig ved siden av jobb og studier,
-            og dermed har begrenset med tid til å snakke i telefonen.
+            Våre kontaktpersoner foretrekker å få henvendelser og spørsmål
+            skriftlig via e-post eller kontaktskjema. Dette fordi alle som
+            jobber med The Gathering gjør dette frivillig ved siden av jobb og
+            studier, og dermed har begrenset med tid til å snakke i telefonen.
           </p>
           <p>
-            Enkelte tjenester er også tilgjengelig på telefon, se full oversikt
-            under skjema
+            Enkelte tjenester er i perioder tilgjengelig på telefon. Du finner
+            oppdatert oversikt over aktive kontaktkanaler på denne siden.
           </p>
 
           <p>
@@ -88,8 +89,9 @@ const boxStyles = [
           </p>
 
           <p>
-            Legg ved din riktige kontaktinformasjon når du sender inn skjemaet,
-            slik at vi kan svare på din henvendelse på enklest mulig måte.
+            Pass på legge ved din riktige kontaktinformasjon når du tar kontakt
+            med oss, slik at vi kan svare på din henvendelse på enklest mulig
+            måte.
           </p>
         </div>
       </section>
@@ -97,27 +99,35 @@ const boxStyles = [
       <div class:list={[...boxStyles, "bg-white", "text-black"]}>
         <h3 class="text-black mb-2 text-xl font-normal">Kontakt oss på</h3>
         <p class="text-3xl font-bold mb-4">
-          E-post: <a href="mailto:info@tg.no" class="not-prose underline"
-            >info@tg.no</a
-          >
-          <br />
-          Tlf: <a href="tel:004722696900" class="not-prose underline"
-            >22 69 69 00</a
-          >
+          E-post:{" "}
+          <a href="mailto:info@tg.no" class="not-prose underline">
+            info@tg.no
+          </a>
         </p>
         <p>
-          Telefonen er betjent 08:00-20:00 frem til TG, og hele døgnet under
-          arrangementet
+          Når arrangementet nærmer seg vil vi også ha telefon tilgjengelig for
+          henvendelser.
         </p>
       </div>
 
       <div class:list={[...boxStyles, "bg-neutral-800"]}>
         <H2 text="Hvem kan du få kontakt med?" class="mb-8" />
-        <H3 class="mt-6">Deltakerservice (deltakerombud)</H3>
+        <H3 class="mt-6">Ombud</H3>
         <p>
           Passer på at deltakerne våre har det godt og trygt under
-          arrangementet. Kan svare på spørsmål rundt tilrettelegging, allergier,
-          og andre praktiske spørsmål.
+          arrangementet. Kan svare på spørsmål rundt tilrettelegging, og
+          lignende.
+        </p>
+        <dl class="not-prose">
+          <dt class="float-left mr-2">Epost:</dt>
+          <dd>
+            <a href="mailto:simon@tg.no">do@tg.no</a>
+          </dd>
+        </dl>
+        <H3 class="mt-6">Deltakerservice</H3>
+        <p>
+          Svarer på generelle spørsmål fra deltakere om arrangementet, ankomst,
+          billetter, allergi, og lignende.
         </p>
 
         <H3 class="mt-6">Sponsorkontakt</H3>
@@ -128,11 +138,17 @@ const boxStyles = [
         </p>
 
         <dl class="not-prose">
-          <dd><h4><strong>Simon Eriksen Valvik</strong></h4></dd>
-          <dt class="float-left mr-2">Tlf:</dt><dd>
+          <dd>
+            <h4>
+              <strong>Simon Eriksen Valvik</strong>
+            </h4>
+          </dd>
+          <dt class="float-left mr-2">Tlf:</dt>
+          <dd>
             <a href="tel:004740050100">400 50 100</a>
           </dd>
-          <dt class="float-left mr-2">Epost:</dt><dd>
+          <dt class="float-left mr-2">Epost:</dt>
+          <dd>
             <a href="mailto:simon@tg.no">simon@tg.no</a>
           </dd>
         </dl>
@@ -144,11 +160,17 @@ const boxStyles = [
         </p>
 
         <dl class="not-prose">
-          <dd><h4><strong>Simon Eriksen Valvik</strong></h4></dd>
-          <dt class="float-left mr-2">Tlf:</dt><dd>
+          <dd>
+            <h4>
+              <strong>Simon Eriksen Valvik</strong>
+            </h4>
+          </dd>
+          <dt class="float-left mr-2">Tlf:</dt>
+          <dd>
             <a href="tel:004740050100">400 50 100</a>
           </dd>
-          <dt class="float-left mr-2">Epost:</dt><dd>
+          <dt class="float-left mr-2">Epost:</dt>
+          <dd>
             <a href="mailto:presse@tg.no">presse@tg.no</a>
           </dd>
         </dl>

@@ -13,24 +13,27 @@
   },
   "dependencies": {
     "@astrojs/check": "^0.9.12",
-    "@astrojs/node": "^11.1.9",
+    "@astrojs/node": "^11.1.14",
+    "@opentelemetry/api": "^1.10.0",
+    "@opentelemetry/auto-instrumentations-node": "^0.83.1",
+    "@opentelemetry/instrumentation": "^0.301.2",
     "@tailwindcss/typography": "^0.5.20",
-    "@tailwindcss/vite": "^4.3.3",
-    "astro": "^7.4.2",
-    "astro-lazy-youtube-embed": "^0.5.5",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.4.13",
+    "astro-lazy-youtube-embed": "^0.7.0",
     "canvas-confetti": "^1.9.4",
     "leaflet": "^1.9.4",
     "node-cache": "^5.1.2",
-    "tailwindcss": "^4.3.3",
+    "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3"
   },
   "devDependencies": {
     "@types/jquery": "^3.5.34",
-    "@types/leaflet": "^1.9.22",
+    "@types/leaflet": "^1.9.23",
     "husky": "^9.1.7",
-    "lint-staged": "^16.4.0",
-    "prettier": "^3.9.10",
-    "prettier-plugin-astro": "^0.14.1"
+    "lint-staged": "^17.6.3",
+    "prettier": "^3.10.1",
+    "prettier-plugin-astro": "^1.1.2"
   },
   "lint-staged": {
     "*.{js,ts,mjs,css,md,astro,yaml,json}": "prettier --write"

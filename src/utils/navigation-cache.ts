@@ -37,6 +37,7 @@ export async function getCachedNavigationItems(
     },
     {
       title: "Billetter",
+      path: "/tickets",
       items: [
         { title: "Vilkår", path: "/tickets/terms-and-conditions" },
         { title: "Arrangementsregler", path: "/event/rules" },
