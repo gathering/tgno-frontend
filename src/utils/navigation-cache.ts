@@ -33,6 +33,7 @@ export async function getCachedNavigationItems(
         { title: "Konstruksjonsregler", path: "/event/construction-rules" },
         { title: "Bli utstiller", path: "/about/expo" },
         { title: "Bli sponsor", path: "/about/sponsor" },
+        { title: "Bli frivillig", path: "/about/volunteer" },
       ],
     },
     {
